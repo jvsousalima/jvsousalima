@@ -47,5 +47,5 @@ I am a Computer Science undergraduate at **UNIESP** (3rd semester) with hands-on
 
 Many of my recent prototypes are built using AI-assisted engineering workflows (human-directed architecture, validation, and testing). All repositories include explicit scope notes.
 
-- **LinkedIn:** [linkedin.com/in/joao-victor-sousa](https://www.linkedin.com/)
+- **LinkedIn:** [linkedin.com/in/joão-victor-sousa](https://www.linkedin.com/in/jo%C3%A3o-victor-sousa-807398406/)
 - **Email:** sousa.podis@gmail.com
