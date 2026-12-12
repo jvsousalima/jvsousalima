@@ -31,6 +31,8 @@ I am a Computer Science undergraduate at **UNIESP** (3rd semester) with hands-on
 - **[Maps Site Factory](https://github.com/jvsousalima/maps-site-factory)** — Automated lead-to-website generation & Lighthouse/Axe audit pipeline (`Node.js`, `Gemini API`, `Playwright`)
 - **[Blender 3D AI Agent](https://github.com/jvsousalima/blender-3d-agent)** — Autonomous 3D workflow agent (`Python`, `Google ADK`, `MCP`)
 - **[Remote Job Radar](https://github.com/jvsousalima/remote-job-radar)** — Automated remote job aggregator and HTML dashboard (`Python`, `HTML/CSS`)
+- **[Pixel Soul Legends](https://github.com/jvsousalima/pixel-soul-legends)** — 2.5D Pixel Art Tactical Auto-Battler RPG (`Luau --!strict`, `Rojo`, `Wally`, `Selene`, `35+ specs`)
+- **[Morioh-Cho (JoJo Roblox)](https://github.com/jvsousalima/morioh-cho-roblox)** — Stylized 3D environment & Stand/destruction systems (`Luau`, `Rojo`, `Blender`)
 - **[Anomaly Vault Heist](https://github.com/jvsousalima/anomaly-vault-heist)** — Modular Roblox game architecture (`Luau`, `Rojo`, `Blender`)
 
 ---
