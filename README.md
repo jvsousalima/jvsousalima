@@ -27,6 +27,7 @@ I am a Computer Science undergraduate at **UNIESP** (3rd semester) with hands-on
 ### 03 · Selected Projects
 
 - **[Lance](https://github.com/jvsousalima/lance)** — 3D match replays for any Roblox game, in the browser (`Luau`, `TypeScript`, `Three.js`, `Supabase`) · [Live](https://lance-replay-sigma.vercel.app)
+- **[Plateau](https://github.com/jvsousalima/plateau)** — Simulates 5,000 players to find where a game economy makes them quit (`TypeScript`, `Web Workers`, `Canvas`) · [Live](https://plateau-economy.vercel.app)
 - **[HospedaJP](https://github.com/jvsousalima/hospedajp)** — Full-stack hospitality & booking platform (`Next.js`, `Supabase`, `PostgreSQL`) · [Live](https://hospedajp.vercel.app)
 - **[FidelizaJP](https://github.com/jvsousalima/fidelizajp)** — Digital customer loyalty & retention SaaS (`Next.js`, `Supabase`, `RLS`) · [Live](https://fidelizajp.vercel.app)
 - **[Maps Site Factory](https://github.com/jvsousalima/maps-site-factory)** — Automated lead-to-website generation & Lighthouse/Axe audit pipeline (`Node.js`, `Gemini API`, `Playwright`)
